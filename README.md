@@ -49,7 +49,7 @@ PyQt5 (仅GUI版本需要)
 ### 1. 克隆项目
 
 ```bash
-git clone https://github.com/SGYLING/yccol.git
+git clone https://github.com/ycc77cn/yccol.git
 cd yccol
 ```
 
